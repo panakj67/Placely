@@ -1,0 +1,200 @@
+# ===============================================
+# ENVIRONMENT & SECRETS (CRITICAL - DO NOT COMMIT)
+# ===============================================
+.env
+.env
+frontend/.env
+frontend/.env.example
+server/.env
+server/.env.example
+.env.example
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+.env.staging
+.env.*.js
+.env.*.ts
+
+# ===============================================
+# DEPENDENCIES & BUILD OUTPUTS
+# ===============================================
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/build/
+frontend/.vite/
+frontend/.output/
+frontend/.vinxi/
+frontend/.nitro/
+frontend/coverage/
+frontend/*.tsbuildinfo
+
+# Server
+server/node_modules/
+server/dist/
+server/build/
+server/coverage/
+server/logs/
+server/.output/
+
+# Root
+node_modules/
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.tanstack/**
+.nitro/
+
+# ===============================================
+# LOGS & DEBUGGING
+# ===============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ===============================================
+# IDE & EDITOR
+# ===============================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+.idea_modules/
+*.sublime-project
+*.sublime-workspace
+.vs/
+.vscode-test
+*.code-workspace
+.history/
+.vim/
+*.iml
+
+# ===============================================
+# OS SPECIFIC
+# ===============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===============================================
+# TEMPORARY & CACHE
+# ===============================================
+*.local
+.cache/
+.turbo/
+dist-old/
+tmp/
+temp/
+
+# ===============================================
+# WINDOWS SPECIFIC
+# ===============================================
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+Thumbs.db
+
+# ===============================================
+# LOCK FILES (Platform-specific - optional to commit)
+# Keep one approach: either commit all or none
+# Currently allowing package.json + lock files to be tracked
+# If you prefer, uncomment below:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+
+# ===============================================
+# WRANGLER / CLOUDFLARE WORKERS
+# ===============================================
+.wrangler/
+.dev.vars
+wrangler.toml.local
+
+# ===============================================
+# SUPABASE
+# ===============================================
+supabase/.branches/
+supabase/.temp/
+supabase/seed.sql.local
+
+# ===============================================
+# DATABASE & CREDENTIALS (CRITICAL)
+# ===============================================
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+.ssh/
+private_key*
+public_key*
+secrets.json
+credentials.json
+.firebase/
+.firebaserc
+
+# ===============================================
+# TEST & COVERAGE
+# ===============================================
+coverage/
+.nyc_output/
+*.lcov
+test-results/
+.test-cache/
+
+# ===============================================
+# DOCKER
+# ===============================================
+.dockerignore
+docker-compose.override.yml
+
+# ===============================================
+# GIT MERGE/REBASE
+# ===============================================
+*.orig
+*.rej
+
+# ===============================================
+# ROOT LEVEL EXCLUSIONS (ONLY frontend & server)
+# ===============================================
+# Ignore all root-level items
+/*
+/.github
+/.git
+
+# Allow only frontend and server folders
+!/frontend/
+!/server/
+
+# Allow .gitignore itself
+!/.gitignore
+
+# Optionally allow root config files (uncomment if needed)
+!/README.md
+!/package.json
+!/bun.lockb
+!/tsconfig.json
+!/vite.config.ts
+!/wrangler.jsonc
